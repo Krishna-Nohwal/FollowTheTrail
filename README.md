@@ -187,8 +187,14 @@ FollowTheTrail/
 If you use this work, please cite the paper:
 
 ```bibtex
-TODO
+@InProceedings{Nohwal_2027_WACV,
+    author    = {Nohwal, Krishna and Soni, Pawan and Kanhangad, Vivek},
+    title     = {FollowTheTrail: Representation Trajectories for Generalizable Deepfake Detection},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {January},
+    year      = {2027},
+    pages     = {9021-9032}
+}
 ```
 
-No license has been selected for this code yet. The authors should add their chosen license before public release.
 #
