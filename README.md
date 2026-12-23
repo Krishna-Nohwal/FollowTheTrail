@@ -7,7 +7,9 @@
 ![Status](https://img.shields.io/badge/Status-Research%20Code-lightgrey)
 
 **Accepted at WACV 2027**
-
+<p align="center">
+  <img src="assets/poster.png" alt="Poster" width="700">
+</p>
 </div>
 
 ---
